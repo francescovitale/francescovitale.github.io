@@ -1,164 +1,921 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Francesco Vitale | Professional Profile</title>
-<meta name="description" content="Professional academic and educational profile of Francesco Vitale.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francesco Vitale, Ph.D. | Academic Profile</title>
+  <meta name="description" content="Academic profile of Francesco Vitale, Ph.D., Postdoctoral Researcher at the University of Naples Federico II specializing in Process Mining, Machine Learning, Digital Twins, and Anomaly Detection for Industrial Cyber-Physical Systems." />
+  <style>
+    :root {
+      --primary: #0f2942;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --radius: 10px;
+      --shadow: 0 2px 10px rgba(15, 41, 66, 0.06);
+    }
 
-<style>
-* { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: #293747;
-  background: #f7f8fa;
-  line-height: 1.7;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-header {
-  background: #173653;
-  color: white;
-  padding: 65px 20px;
-  text-align: center;
-}
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
 
-header h1 {
-  font-size: 42px;
-  margin: 0;
-}
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-header p {
-  color: #d7e5ef;
-  font-size: 18px;
-}
+    a:hover {
+      text-decoration: underline;
+    }
 
-nav {
-  background: white;
-  padding: 16px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-}
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, #0f2942 0%, #1e3a5f 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem 2.75rem;
+      text-align: center;
+    }
 
-nav a {
-  color: #173653;
-  text-decoration: none;
-  margin: 0 12px;
-  font-weight: bold;
-}
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
+    }
 
-main {
-  max-width: 900px;
-  margin: 35px auto;
-  padding: 0 22px;
-}
+    .subtitle {
+      font-size: 1.1rem;
+      color: #dbeafe;
+      max-width: 720px;
+      margin: 0 auto 0.35rem;
+    }
 
-section {
-  background: white;
-  padding: 28px;
-  margin-bottom: 22px;
-  border-radius: 10px;
-  box-shadow: 0 2px 12px #0000000a;
-}
+    .affiliation {
+      font-size: 0.96rem;
+      color: #cbd5e1;
+      margin-bottom: 1.4rem;
+    }
 
-h2 {
-  color: #173653;
-  border-bottom: 2px solid #dce5ec;
-  padding-bottom: 10px;
-}
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
 
-.button {
-  display: inline-block;
-  background: #173653;
-  color: white;
-  padding: 11px 22px;
-  text-decoration: none;
-  border-radius: 5px;
-  margin-top: 10px;
-}
+    .hero-links a {
+      display: inline-block;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: background 0.2s ease;
+    }
 
-footer {
-  text-align: center;
-  padding: 25px;
-  background: #173653;
-  color: white;
-}
+    .hero-links a:hover {
+      background: rgba(255, 255, 255, 0.24);
+      text-decoration: none;
+    }
 
-@media(max-width:600px) {
-  header h1 { font-size: 32px; }
-  nav a { display: inline-block; margin: 5px; }
-}
-</style>
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem 1.25rem;
+    }
+
+    nav a {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 0.25rem 0.4rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1020px;
+      margin: 2.2rem auto 3.5rem;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 4.5rem;
+    }
+
+    section h2 {
+      font-size: 1.45rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+
+    section h3 {
+      font-size: 1.08rem;
+      color: var(--primary);
+      margin-top: 1.35rem;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tags / Skills */
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.5rem;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* Timeline Entries */
+    .entry {
+      padding-left: 1rem;
+      border-left: 3px solid #cbd5e1;
+      margin-bottom: 1.35rem;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.4rem 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.02rem;
+    }
+
+    .entry-date {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      font-size: 0.93rem;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+    }
+
+    .entry p,
+    .entry ul {
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    ul.clean-list {
+      padding-left: 1.2rem;
+      margin-top: 0.35rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 0.45rem;
+      font-size: 0.94rem;
+    }
+
+    /* Projects Grid */
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem 1.2rem;
+      background: #fcfdff;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .card-title {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.98rem;
+    }
+
+    .card-meta {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .card-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+    }
+
+    /* Publications */
+    .pub-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--primary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .pub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .pub-item {
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #ffffff;
+      font-size: 0.93rem;
+    }
+
+    .pub-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.12rem 0.5rem;
+      border-radius: 4px;
+      margin-right: 0.45rem;
+      vertical-align: middle;
+    }
+
+    .badge-journal {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .badge-conf {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .badge-award {
+      background: #fef3c7;
+      color: #92400e;
+      margin-left: 0.35rem;
+    }
+
+    .pub-title {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .pub-venue {
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      background: #fcfdff;
+    }
+
+    .contact-label {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    @media (max-width: 640px) {
+      header h1 {
+        font-size: 1.9rem;
+      }
+      section {
+        padding: 1.35rem;
+      }
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
-  <h1>Francesco Vitale</h1>
-  <p>Academic Profile | Education | Professional Experience</p>
-  <p>Welcome to my professional website</p>
-</header>
+  <header>
+    <h1>Francesco Vitale, Ph.D.</h1>
+    <p class="subtitle">Postdoctoral Researcher in Information Technology and Electrical Engineering</p>
+    <p class="affiliation">Department of Electrical Engineering and Information Technology (DIETI) · University of Naples Federico II, Italy</p>
+    <div class="hero-links">
+      <a href="mailto:francesco.vitale@unina.it">Email</a>
+      <a href="https://scholar.google.com/citations?user=F10ufXoAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/francesco-vitale-86012221a" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Francesco-Vitale-10" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
 
-<nav>
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#experience">Experience</a>
-  <a href="#skills">Skills</a>
-  <a href="#contact">Contact</a>
-</nav>
+  <nav aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Expertise</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#teaching-service">Teaching &amp; Service</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-<main>
+  <main>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    Welcome to my professional website.
-    I am Francesco Vitale. This website presents
-    my academic background, professional experience,
-    qualifications and areas of expertise.
-  </p>
-  <p>
-    [Add your professional biography here.]
-  </p>
-</section>
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Postdoctoral Researcher at the Department of Electrical Engineering and Information Technology (DIETI),
+        <strong>University of Naples Federico II</strong>, where I earned both my M.Sc. in Computer Engineering and my
+        Ph.D. (<em>Doctor Europaeus</em>) in Information Technology and Electrical Engineering.
+      </p>
+      <p>
+        My research focuses on <strong>Industrial Cyber-Physical Systems (ICPS)</strong>, integrating
+        <strong>Process Mining</strong> and <strong>Machine Learning</strong> for: (1) time-series and event-log analysis,
+        (2) data-driven modeling of complex systems for <strong>Digital Twin</strong> development, and
+        (3) physical- and application-level <strong>Anomaly Detection</strong>.
+      </p>
+      <p>
+        I have transferred theoretical methodologies onto real-world testbeds and simulated scenarios across railway
+        systems (in partnership with Hitachi Rail STS), water distribution networks, smart manufacturing, IIoT,
+        cybersecurity, smart cities, and clinical pathways. My academic path includes international research periods as
+        an Erasmus+ student at <strong>Linnaeus University</strong> (Sweden) and as a Visiting Researcher at the
+        Process and Data Science Group (PADS) at <strong>RWTH Aachen University</strong> (Germany).
+      </p>
+    </section>
 
-<section id="education">
-  <h2>Education & Qualifications</h2>
-  <p>[Add your university degrees and qualifications.]</p>
-  <p>[Add certifications and professional training.]</p>
-</section>
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2>Research Experience &amp; Visiting Periods</h2>
 
-<section id="experience">
-  <h2>Professional Experience</h2>
-  <p>[Add your professional positions and experience.]</p>
-</section>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Postdoctoral Research Contractor</span>
+          <span class="entry-date">Jan 2026 – Present</span>
+        </div>
+        <div class="entry-org">DIETI, University of Naples Federico II, Italy</div>
+        <p>
+          Research within <strong>MEDITATE</strong> (PRIN 2022_PE6: digital models for ADAS co-simulation testing scenarios)
+          and <strong>BEYOND</strong> (HORIZON-EIC-2023: intelligent methods for simultaneous fault detection and diagnosis
+          in vapor-compression heating and cooling systems).
+        </p>
+      </div>
 
-<section id="skills">
-  <h2>Skills & Expertise</h2>
-  <ul>
-    <li>[Area of expertise 1]</li>
-    <li>[Area of expertise 2]</li>
-    <li>[Area of expertise 3]</li>
-  </ul>
-</section>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Postdoctoral Research Fellow</span>
+          <span class="entry-date">Nov 2024 – Nov 2025</span>
+        </div>
+        <div class="entry-org">DIETI, University of Naples Federico II, Italy</div>
+        <p>
+          Research within the PNRR National Center <strong>ICSC</strong> (HPC, Big Data and Quantum Computing — Spoke 9),
+          developing anomaly detection frameworks for sensor networks and smart city infrastructures across environmental
+          monitoring, network traffic classification, smart manufacturing, digital services, and railway systems.
+        </p>
+      </div>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>For professional enquiries, please contact me:</p>
-  <p>Email: [Your professional email]</p>
-  <a class="button" href="mailto:YOUR-EMAIL@example.com">
-    Contact Me
-  </a>
-</section>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Visiting Researcher</span>
+          <span class="entry-date">Oct 2022 &amp; Sep – Oct 2023</span>
+        </div>
+        <div class="entry-org">Complex Systems &amp; Security Lab (COSERITY), Università Campus Bio-Medico di Roma, Italy · Host: Prof. Roberto Setola</div>
+        <p>
+          Contributed to anomaly inference systems for industrial control networks under the <em>Industrial Cyber Shield (ICS)</em>
+          and <em>DRIVERS</em> projects, validating approaches on a hardware-in-the-loop Water Distribution Testbed.
+        </p>
+      </div>
 
-</main>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Visiting Researcher</span>
+          <span class="entry-date">Feb – Jul 2023</span>
+        </div>
+        <div class="entry-org">Process and Data Science Group (PADS), RWTH Aachen University, Germany · Host: Prof. Wil M. P. van der Aalst</div>
+        <p>
+          Investigated Process Mining for Industry 4.0 and Cyber-Physical Systems, developing explainable conformance-checking
+          and dimensionality-reduction techniques validated on healthcare (COVAS), railway (ERTMS), and industrial logs.
+        </p>
+      </div>
 
-<footer>
-  <p>© 2026 Francesco Vitale | Professional Website</p>
-</footer>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Erasmus+ Research Student</span>
+          <span class="entry-date">Jan – Jun 2021</span>
+        </div>
+        <div class="entry-org">Department of Computer Science, Linnaeus University, Sweden · Host: Prof. Francesco Flammini</div>
+        <p>
+          Applied Process Mining techniques to railway system compliance monitoring for my M.Sc. thesis.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION & AWARDS -->
+    <section id="education">
+      <h2>Education, Awards &amp; Certifications</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Ph.D. in Information Technology and Electrical Engineering (Doctor Europaeus)</span>
+          <span class="entry-date">Feb 2025</span>
+        </div>
+        <div class="entry-org">University of Naples Federico II, Italy · Advisor: Prof. Nicola Mazzocca · Industry Partner: Hitachi Rail STS</div>
+        <p>
+          Thesis: <em>"Anomaly Detection by Process Mining and Machine Learning for Industrial Cyber-Physical Systems"</em>
+          (<a href="https://www.fedoa.unina.it/16440/1/Vitale_Francesco_37.pdf" target="_blank" rel="noopener">PDF</a>).
+          Visiting period at RWTH Aachen University, Germany.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">M.Sc. in Computer Engineering (LM-32) — 110/110 cum laude</span>
+          <span class="entry-date">Sep 2021</span>
+        </div>
+        <div class="entry-org">University of Naples Federico II, Italy · Advisors: Prof. Nicola Mazzocca, Prof. Francesco Flammini</div>
+        <p>
+          Thesis: <em>"Run-Time Anomaly Detection With Process Mining: Methodology and Railway System Compliance Case-Study"</em>
+          (<a href="https://www.diva-portal.org/smash/get/diva2:1571574/FULLTEXT01.pdf" target="_blank" rel="noopener">PDF</a>).
+          Developed during an Erasmus+ exchange at Linnaeus University, Sweden.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">B.Sc. in Computer Engineering (L-8) — 110/110 cum laude</span>
+          <span class="entry-date">Sep 2019</span>
+        </div>
+        <div class="entry-org">University of Naples Federico II, Italy · Advisor: Prof. Roberto Canonico</div>
+        <p>Thesis: <em>"Using Edge Computing to support the Internet of Things"</em>.</p>
+      </div>
+
+      <h3>Awards &amp; Qualifications</h3>
+      <ul class="clean-list">
+        <li><strong>Best Paper Award (MLISE 2026)</strong> — <em>"Towards Energy-Efficient Federated Anomaly Detection in Dynamic Environments"</em>, 6th International Conference on Machine Learning and Intelligent Systems Engineering, Naples, Italy (May 2026).</li>
+        <li><strong>Licensed Information Engineer (Section A)</strong> — Italian Professional Engineering Qualification (2023).</li>
+        <li><strong>Cambridge English C1 Advanced</strong> — Score 203/210, CEFR Level C2 (2023).</li>
+      </ul>
+    </section>
+
+    <!-- SKILLS & EXPERTISE -->
+    <section id="skills">
+      <h2>Research Areas &amp; Expertise</h2>
+      <div class="tag-list">
+        <span class="tag">Industrial Cyber-Physical Systems (ICPS)</span>
+        <span class="tag">Process Mining &amp; Conformance Checking</span>
+        <span class="tag">Data-Driven Digital Twins</span>
+        <span class="tag">Anomaly Detection &amp; Fault Diagnosis</span>
+        <span class="tag">Machine Learning &amp; Deep Learning</span>
+        <span class="tag">Federated Learning &amp; Edge AI (Rust / STM32)</span>
+        <span class="tag">Stochastic Petri Nets</span>
+        <span class="tag">Dynamic Bayesian Networks (TV-DBN / d-TV-DBN)</span>
+        <span class="tag">Explainable AI (SHAP) &amp; LLMs for Runtime Monitoring</span>
+        <span class="tag">Network Cybersecurity &amp; IDS</span>
+        <span class="tag">RISC-V Hardware Security Auditing</span>
+        <span class="tag">Real-Time Virtualization (Xen / MPSoC)</span>
+        <span class="tag">Railway Systems (ERTMS/ETCS)</span>
+        <span class="tag">Clinical Pathway Analysis &amp; Differential Privacy</span>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="pub-controls" role="group" aria-label="Filter publications">
+        <button class="filter-btn active" data-filter="all">All (20)</button>
+        <button class="filter-btn" data-filter="journal">Journal Articles (11)</button>
+        <button class="filter-btn" data-filter="conference">Conference Papers (9)</button>
+      </div>
+
+      <ol class="pub-list" id="pub-list">
+        <!-- Journals -->
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J1</span>
+          <strong>F. Vitale</strong>, A. Senese, S. Quer, G. Acampora, N. Mazzocca, E. Giusto,
+          <span class="pub-title">"A Weakly Supervised Framework for Low-Cost and Reliable Air Pollution Monitoring,"</span>
+          <span class="pub-venue">IEEE Internet of Things Journal</span>, vol. 13, no. 23, pp. 59216–59228, 2026.
+          <a href="https://doi.org/10.1109/JIOT.2026.3737263" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J2</span>
+          <strong>F. Vitale</strong>, F. Flammini, M. Caporuscio, N. Mazzocca,
+          <span class="pub-title">"Architecting software monitors for control-flow anomaly detection through large language models and conformance checking,"</span>
+          <span class="pub-venue">Information and Software Technology</span>, vol. 195, Art. no. 108133, 2026.
+          <a href="https://doi.org/10.1016/j.infsof.2026.108133" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J3</span>
+          <strong>F. Vitale</strong>, N. Dall'Ora, S. Gaiardelli, E. Fraccaroli, N. Mazzocca, F. Fummi,
+          <span class="pub-title">"Process mining-driven modeling and simulation to enhance fault diagnosis in cyber-physical systems,"</span>
+          <span class="pub-venue">Journal of Manufacturing Systems</span>, vol. 84, pp. 189–206, 2026.
+          <a href="https://doi.org/10.1016/j.jmsy.2025.12.005" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J4</span>
+          S. Guarino, <strong>F. Vitale</strong>, E. Del Prete, L. Faramondi, N. Mazzocca, R. Setola,
+          <span class="pub-title">"d-TV-DBN: A Hierarchical and Distributed Architecture for Scalable Cyber-Physical Anomaly Detection With Bayesian Networks,"</span>
+          <span class="pub-venue">IEEE Transactions on Emerging Topics in Computing</span>, vol. 14, no. 3, pp. 867–878, 2026.
+          <a href="https://doi.org/10.1109/TETC.2025.3573051" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J5</span>
+          <strong>F. Vitale</strong>, M. Pegoraro, W. M. P. van der Aalst, N. Mazzocca,
+          <span class="pub-title">"Control-flow anomaly detection by process mining-based feature extraction and dimensionality reduction,"</span>
+          <span class="pub-venue">Knowledge-Based Systems</span>, vol. 310, Art. no. 112970, 2025.
+          <a href="https://doi.org/10.1016/j.knosys.2025.112970" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J6</span>
+          <strong>F. Vitale</strong>, S. Guarino, F. Flammini, L. Faramondi, N. Mazzocca, R. Setola,
+          <span class="pub-title">"Process Mining for Digital Twin Development of Industrial Cyber-Physical Systems,"</span>
+          <span class="pub-venue">IEEE Transactions on Industrial Informatics</span>, vol. 21, no. 1, pp. 866–875, 2025.
+          <a href="https://doi.org/10.1109/TII.2024.3465600" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J7</span>
+          S. Guarino, <strong>F. Vitale</strong>, F. Flammini, L. Faramondi, N. Mazzocca, R. Setola,
+          <span class="pub-title">"A Two-Level Fusion Framework for Cyber-Physical Anomaly Detection,"</span>
+          <span class="pub-venue">IEEE Transactions on Industrial Cyber-Physical Systems</span>, vol. 2, pp. 1–13, 2024.
+          <a href="https://doi.org/10.1109/TICPS.2023.3336608" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J8</span>
+          <strong>F. Vitale</strong>, F. De Vita, N. Mazzocca, D. Bruneo,
+          <span class="pub-title">"A Process Mining-based unsupervised Anomaly Detection technique for the Industrial Internet of Things,"</span>
+          <span class="pub-venue">Internet of Things</span>, vol. 24, Art. no. 100993, 2023.
+          <a href="https://doi.org/10.1016/j.iot.2023.100993" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J9</span>
+          A. De Benedictis, F. Flammini, N. Mazzocca, A. Somma, <strong>F. Vitale</strong>,
+          <span class="pub-title">"Digital Twins for Anomaly Detection in the Industrial Internet of Things: Conceptual Architecture and Proof-of-Concept,"</span>
+          <span class="pub-venue">IEEE Transactions on Industrial Informatics</span>, vol. 19, no. 12, pp. 11553–11563, 2023.
+          <a href="https://doi.org/10.1109/TII.2023.3246983" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J10</span>
+          M. Cinque, L. De Simone, N. Mazzocca, D. Ottaviano, <strong>F. Vitale</strong>,
+          <span class="pub-title">"Evaluating virtualization for fog monitoring of real-time applications in mixed-criticality systems,"</span>
+          <span class="pub-venue">Real-Time Systems</span>, vol. 59, pp. 534–567, 2023.
+          <a href="https://doi.org/10.1007/s11241-023-09410-4" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="journal">
+          <span class="pub-badge badge-journal">J11</span>
+          P. Singh, M. Saman Azari, <strong>F. Vitale</strong>, F. Flammini, N. Mazzocca, M. Caporuscio, J. Thornadtsson,
+          <span class="pub-title">"Using log analytics and process mining to enable self-healing in the Internet of Things,"</span>
+          <span class="pub-venue">Environment Systems and Decisions</span>, vol. 42, no. 2, pp. 234–250, 2022.
+          <a href="https://doi.org/10.1007/s10669-022-09859-x" target="_blank" rel="noopener">DOI</a>
+        </li>
+
+        <!-- Conferences -->
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C1</span>
+          S. Bramante, <strong>F. Vitale</strong>,
+          <span class="pub-title">"An Embedded Testbed to Measure Energy and Accuracy in Federated Anomaly Detection under Concept Drift,"</span>
+          <span class="pub-venue">Proc. of the 2026 Forum on Specification &amp; Design Languages (FDL)</span>, 2026.
+          <a href="https://doi.org/10.1109/FDL71572.2026.11724686" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C2</span>
+          S. Bramante, M. Busi, A. Cilardo, R. Focardi, F. Luccio, N. Mazzocca, <strong>F. Vitale</strong>,
+          <span class="pub-title">"Security Auditing for RISC-V SoCs via Process Mining,"</span>
+          <span class="pub-venue">ARES 2026 Workshops, LNCS</span>, vol. 16903, pp. 589–604, Springer, 2027.
+          <a href="https://doi.org/10.1007/978-3-032-37218-5_34" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C3</span>
+          <strong>F. Vitale</strong>, F. Grimaldi, M. Rak, N. Mazzocca,
+          <span class="pub-title">"Enhancing Anomaly-Based Intrusion Detection Systems with Process Mining,"</span>
+          <span class="pub-venue">Proc. of the 2026 IEEE International Conference on Cyber Security and Resilience (CSR)</span>, pp. 119–125, 2026.
+          <a href="https://doi.org/10.1109/CSR69374.2026.11759941" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C4</span>
+          <strong>F. Vitale</strong>, S. Guarino, S. Perone, M. Rak, N. Mazzocca,
+          <span class="pub-title">"Dynamic Risk Assessment by Bayesian Attack Graphs and Process Mining,"</span>
+          <span class="pub-venue">Proc. of the 2026 IEEE International Conference on Cyber Security and Resilience (CSR)</span>, pp. 324–329, 2026.
+          <a href="https://doi.org/10.1109/CSR69374.2026.11759628" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C5</span>
+          <strong>F. Vitale</strong>, S. Bramante, A. Cilardo, F. Flammini, N. Mazzocca,
+          <span class="pub-title">"Towards Energy-Efficient Federated Anomaly Detection in Dynamic Environments,"</span>
+          <span class="pub-venue">Proc. of the 2026 6th International Conference on Machine Learning and Intelligent Systems Engineering (MLISE)</span>, pp. 91–95, 2026.
+          <a href="https://doi.org/10.1109/MLISE70044.2026.11607598" target="_blank" rel="noopener">DOI</a>
+          <span class="pub-badge badge-award">Best Paper Award</span>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C6</span>
+          <strong>F. Vitale</strong>, N. Mazzocca, S. Guarino,
+          <span class="pub-title">"Privacy-Preserving Process Mining for Clinical Pathway Analysis and Classification,"</span>
+          <span class="pub-venue">Proc. of the European Safety and Reliability Conference (ESREL 2026)</span>, pp. 3437–3444, Research Publishing, 2026.
+          <a href="https://doi.org/10.3850/ESREL2026061419_esrel26-p27785-cd" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C7</span>
+          <strong>F. Vitale</strong>, P. Palmiero, M. Rak, N. Mazzocca,
+          <span class="pub-title">"Network Traffic Analysis with Process Mining: The UPSIDE Case Study,"</span>
+          <span class="pub-venue">Proc. of the 2026 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)</span>, 2026.
+          <a href="https://doi.org/10.1109/I2MTC66907.2026.11694923" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C8</span>
+          <strong>F. Vitale</strong>, N. Mazzocca,
+          <span class="pub-title">"Adaptive Identification and Modeling of Clinical Pathways with Process Mining,"</span>
+          <span class="pub-venue">Proc. of the 41st ACM/SIGAPP Symposium on Applied Computing (SAC '26)</span>, ACM, 2026.
+          <a href="https://doi.org/10.1145/3748522.3779942" target="_blank" rel="noopener">DOI</a>
+        </li>
+        <li class="pub-item" data-type="conference">
+          <span class="pub-badge badge-conf">C9</span>
+          <strong>F. Vitale</strong>, T. Zoppi, F. Flammini, N. Mazzocca,
+          <span class="pub-title">"Run-Time Monitoring of ERTMS/ETCS Control Flow by Process Mining,"</span>
+          <span class="pub-venue">RSSRail 2025, LNCS</span>, vol. 16236, pp. 182–200, Springer, 2026.
+          <a href="https://doi.org/10.1007/978-3-032-10762-6_15" target="_blank" rel="noopener">DOI</a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- RESEARCH PROJECTS -->
+    <section id="projects">
+      <h2>Research Projects</h2>
+      <div class="grid-two">
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">BEYOND</span>
+            <span class="card-meta">HORIZON-EIC-2023</span>
+          </div>
+          <p>Intelligent simultaneous fault detection and diagnosis in vapor-compression heating and cooling systems.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">ECHO-TWIN</span>
+            <span class="card-meta">MUR · 2026 – Present</span>
+          </div>
+          <p>AI and Process Mining for data-driven behavioral modeling, anomaly detection, and alert explanation in Intrusion Detection Systems (IDS).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">MEDITATE</span>
+            <span class="card-meta">PRIN 2022 · 2026 – 2027</span>
+          </div>
+          <p>Digital models for ADAS co-simulation testing scenarios and weakly supervised anomaly detection from low-cost sensors.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">SUPREME</span>
+            <span class="card-meta">PR Veneto FESR · 2024 – 2026</span>
+          </div>
+          <p>Process mining and stochastic Petri nets for online fault diagnosis in smart manufacturing CPS (validated on the ROAD robotic arm benchmark).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">UPSIDE</span>
+            <span class="card-meta">MUR · 2024 – 2026</span>
+          </div>
+          <p>Unsupervised process mining for packet-level TCP traffic analysis, network state modeling via Petri nets, and traffic classification.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">Industrial Cyber Shield (ICS)</span>
+            <span class="card-meta">INAIL BRIC · 2023 – 2025</span>
+          </div>
+          <p>Hierarchical Bayesian Networks (TV-DBN / d-TV-DBN) and Process Mining Digital Twins for anomaly detection in critical infrastructures (Water Distribution Testbed).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">PNRR ICSC (Spoke 1 &amp; Spoke 9)</span>
+            <span class="card-meta">NextGenerationEU · 2022 – 2025</span>
+          </div>
+          <p>Anomaly detection across IIoT, smart cities, manufacturing, railways (ERTMS/ETCS), federated edge learning, and privacy-preserving clinical pathways.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">EUROfusion Consortium</span>
+            <span class="card-meta">Euratom · 2022 – 2023</span>
+          </div>
+          <p>Model-based evaluation of Xen virtualization on MPSoC for real-time mixed-criticality fog monitoring in ITER plasma vertical stabilization.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">Hitachi Rail STS Fellowship</span>
+            <span class="card-meta">Industry Ph.D. · 2021 – 2024</span>
+          </div>
+          <p>Digital Twins, embedded systems, process mining, and federated learning for monitoring ERTMS/ETCS railway systems.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <span class="card-title">COVAS</span>
+            <span class="card-meta">RWTH Aachen · 2023</span>
+          </div>
+          <p>Explainable conformance-checking feature extraction and dimensionality reduction for control-flow anomaly detection across clinical, railway, and industrial logs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHING, SERVICE & TALKS -->
+    <section id="teaching-service">
+      <h2>Teaching, Academic Service &amp; Invited Talks</h2>
+
+      <h3>Teaching &amp; Thesis Supervision</h3>
+      <ul class="clean-list">
+        <li><strong>Adjunct Lecturer — Elementi di informatica (6 CFU, 48h):</strong> B.Sc. in Chemical &amp; Materials Engineering (2025/2026) and Mechanical &amp; Aerospace Engineering (2024/2025), University of Naples Federico II.</li>
+        <li><strong>Adjunct Lecturer — Reti logiche (6 CFU):</strong> B.Sc. in Electronic and Computer Engineering (2024/2025), University of Campania Luigi Vanvitelli.</li>
+        <li><strong>Teaching Assistant &amp; Tutor (2021–2026):</strong> <em>Architettura dei Sistemi Digitali</em>, <em>Architettura e Progetto dei Calcolatori</em>, <em>Computer Systems Design</em>, <em>Calcolatori Elettronici</em>, and Contract Tutor in <em>Geometria e Analisi</em> (60h), University of Naples Federico II.</li>
+        <li><strong>M.Sc. Thesis Co-Advisor:</strong> Co-supervised 10 M.Sc. theses (2021–2026) on embedded systems, hardware virtualization, AI, and anomaly detection, including industry theses with Hitachi Rail and STMicroelectronics.</li>
+      </ul>
+
+      <h3>Editorial, Organization &amp; Reviewing</h3>
+      <ul class="clean-list">
+        <li><strong>Event Organizer &amp; Chair:</strong> 8th International Workshop on AI for Railways (AI4RAILS @ EDCC 2027, Trondheim); Special Session Chair at FDL 2026 (Rome) and IEEE SMC 2025 (Vienna).</li>
+        <li><strong>Associate Editor:</strong> IEEE International Conference on Systems, Man, and Cybernetics (SMC 2025 &amp; SMC 2026).</li>
+        <li><strong>Program Committee Member:</strong> ACM TRUST 2027, HiPEAC 2027 (OpenSoC4HE), ACM SAC 2026 &amp; 2027 (Applications and Systems for Healthcare), CloudCom 2026 (SCC), ARES 2026 (STAM).</li>
+        <li><strong>Journal Reviewer:</strong> Over 30 international journals including <em>IEEE Transactions on Industrial Informatics</em>, <em>IEEE TSMC: Systems</em>, <em>IEEE Wireless Communications</em>, <em>Knowledge-Based Systems</em>, <em>Computers &amp; Security</em>, <em>Information Systems</em>, <em>ACM TKDD</em>, and <em>Scientific Reports</em>.</li>
+      </ul>
+
+      <h3>Selected Invited Lectures &amp; Seminars</h3>
+      <ul class="clean-list">
+        <li><strong>University of Twente, Netherlands (May 2026):</strong> <em>Process Mining for Clinical Pathway Analysis</em> (Guest Lecture, Process Mining course).</li>
+        <li><strong>University of Florence, RCL Group (Feb 2026):</strong> <em>Enhancing the Dependability of Cyber-Physical Systems through Process Mining</em>.</li>
+        <li><strong>RWTH Aachen University, PADS Group (Feb &amp; Jun 2023):</strong> <em>Process Mining Use Cases for CPS Anomaly Detection</em> &amp; <em>Combining Alignments and Dimensionality Reduction for Anomaly Detection</em>.</li>
+        <li><strong>Università Campus Bio-Medico di Roma (Oct 2022 &amp; Sep 2023):</strong> <em>Process Mining Use Cases &amp; Managing Complexity in Modern Computer Systems</em> (Smart Systems course).</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <div class="contact-label">Academic Email</div>
+          <a href="mailto:francesco.vitale@unina.it">francesco.vitale@unina.it</a>
+        </div>
+        <div class="contact-box">
+          <div class="contact-label">Google Scholar</div>
+          <a href="https://scholar.google.com/citations?user=F10ufXoAAAAJ" target="_blank" rel="noopener">View Publications &amp; Citations</a>
+        </div>
+        <div class="contact-box">
+          <div class="contact-label">LinkedIn</div>
+          <a href="https://www.linkedin.com/in/francesco-vitale-86012221a" target="_blank" rel="noopener">francesco-vitale-86012221a</a>
+        </div>
+        <div class="contact-box">
+          <div class="contact-label">GitHub</div>
+          <a href="https://github.com/Francesco-Vitale-10" target="_blank" rel="noopener">Francesco-Vitale-10</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Francesco Vitale · Department of Electrical Engineering and Information Technology (DIETI), University of Naples Federico II
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('#pub-list .pub-item');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+
+        items.forEach((item) => {
+          item.style.display = (filter === 'all' || item.dataset.type === filter) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
 
 </body>
 </html>
